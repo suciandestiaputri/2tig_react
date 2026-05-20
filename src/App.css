@@ -1,0 +1,15 @@
+/* src/App.css */
+#root {
+  width: 100vw !important; /* Paksa lebar sesuai lebar layar browser */
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  text-align: left;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden; /* Mencegah geser kanan-kiri yang tidak perlu */
+}
