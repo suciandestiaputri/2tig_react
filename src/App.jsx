@@ -1,9 +1,12 @@
 import "./assets/tailwind.css";
 import React, { Suspense } from "react";
 import { Route, Routes } from "react-router-dom";
+import Daisyui from "./pages/Daisyui"
 
 import MainLayout from "./layouts/MainLayout";
 import AuthLayout from "./layouts/AuthLayout";
+import Products from "./pages/Products";
+import ProductDetail from "./pages/ProductsDetail";
 
 
 const LandingPage = React.lazy(() => import("./pertemuan8/pages/LandingPage"));
@@ -28,6 +31,12 @@ function App() {
           <Route path="/" element={<Dashboard />} />
           <Route path="/orders" element={<Orders />} />
           <Route path="/customers" element={<Customers />} />
+          
+          <Route path="/products" element={<Products />} />
+          
+          <Route path="/products/:id" element={<ProductDetail />} /> 
+       
+            <Route path="/daisyui" element={<Daisyui />} /> 
         </Route>
 
         {/* Auth Layout */}
